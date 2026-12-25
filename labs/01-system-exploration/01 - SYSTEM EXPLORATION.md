@@ -5,7 +5,7 @@ cat /etc/os-release
 ```
 
 - **/etc/os-release** is the file that contains the information about the linux distribution.
-![SERVERKERNEL.png](../_resources/SERVERKERNEL.png)
+![SERVERKERNEL.png](../screenshots/SERVERKERNEL.png)
 
 ##   2. 	KERNEL VERSION & ARCHITECTURE
 - To see the  kernel version we use:
