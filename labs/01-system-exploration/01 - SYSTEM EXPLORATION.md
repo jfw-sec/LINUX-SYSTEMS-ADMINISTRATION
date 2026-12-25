@@ -16,7 +16,7 @@ uname -r
 ```
 uname -a
 ```
-![KERNELINFO.png](../_resources/KERNELINFO.png)
+![KERNELINFO.png](screenshots/KERNELINFO.png)
 - The kernel is the core component that manages hardware and software resources, while the shell is where we interact with the operating system.
 
 ## 3. USER AND SYSTEM IDENTITY
@@ -36,7 +36,7 @@ and additional system information is retrieved by:
 ```
 hostnamectl
 ```
-![USERID.png](../_resources/USERID.png)
+![USERID.png](screenshots/USERID.png)
 
 ## 4. HARDWARE RESOURCES
 - To see  the processor's architecture, CPU count and available cores:
@@ -59,13 +59,13 @@ lsblk
 df -hT
 ```
 to look at mounted filesystems, their types, capacities and available space.
-![MEMORYINFO.png](../_resources/MEMORYINFO.png)
+![MEMORYINFO.png](screenshots/MEMORYINFO.png)
 - As we can see i have allocated this machine 4Gigs of RAM and 30Gigs or storage.
 - You can also detect and see what hardware components on the system on which the utility is installed using:
 ```
 lspci
 ```
-![LSPCI.png](../_resources/LSPCI.png)
+![LSPCI.png](screenshots/LSPCI.png)
 
 ## 5. INSPECT NETWORK CONFIGURATION
 - To check for the machine's network interface and ip address:
@@ -88,7 +88,7 @@ ping -c 4 1.1.1.1
 
 ping -c 4 google.com
 ```
-![PING.png](../_resources/PING.png)
+![PING.png](screenshots/PING.png)
 
 ## 6. FILE NAVIGATION
 - To see your current path:
